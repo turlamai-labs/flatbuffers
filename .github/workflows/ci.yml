@@ -47,3 +47,8 @@ jobs:
 
       - name: Run tests
         run: raco test -p flatbuffers
+      - name: Build Scribble reference and check package dependencies
+        run: raco setup --check-pkg-deps -l flatbuffers flatbuffers-doc
+      - name: Render the manual from flatbuffers-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/flatbuffers-doc-render" flatbuffers-doc/scribblings/flatbuffers.scrbl

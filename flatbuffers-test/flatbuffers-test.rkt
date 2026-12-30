@@ -31,7 +31,7 @@
 ;; ---------------------------------------------------------------------------
 
 (define-runtime-path test-dir ".")
-(define pkg-root (simplify-path (build-path test-dir ".." "..")))
+(define pkg-root (simplify-path (build-path test-dir "..")))
 (define schema-path (build-path pkg-root "test" "schema.fbs"))
 (define data-dir (build-path pkg-root "test" "data"))
 

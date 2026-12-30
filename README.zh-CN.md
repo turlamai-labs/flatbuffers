@@ -40,7 +40,7 @@ raco pkg install --auto --link flatbuffers        # from this directory
 
 缺失字段返回调用方提供的默认值（或类型默认值 `0` / `0.0` / `#f`）——即 FlatBuffers 的默认值省略（default elision），构建器与之对称：与其默认值 `equal?` 的 slot 值不会被写入。
 
-完整 API 与围绕 `test/schema.fbs` 的完整示例见 `flatbuffers/scribblings/flatbuffers.scrbl`（或 `raco docs flatbuffers`）。
+完整 API 与围绕 `test/schema.fbs` 的完整示例见 `flatbuffers-doc/scribblings/flatbuffers.scrbl`（或 `raco docs flatbuffers`）。
 
 ## 测试
 
