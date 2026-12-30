@@ -1,5 +1,7 @@
 #lang info
 
+(define name "flatbuffers")
+
 (define collection 'multi)
 (define version "0.1")
 (define pkg-desc
