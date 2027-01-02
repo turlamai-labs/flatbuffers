@@ -48,7 +48,7 @@ Missing fields return the caller-supplied default (or the type default
 `0` / `0.0` / `#f`) — FlatBuffers default elision, mirrored by the builder:
 slot values `equal?` to their default are simply not written.
 
-See `flatbuffers/scribblings/flatbuffers.scrbl` (or `raco docs
+See `flatbuffers-doc/scribblings/flatbuffers.scrbl` (or `raco docs
 flatbuffers`) for the full API and a worked example around
 `test/schema.fbs`.
 

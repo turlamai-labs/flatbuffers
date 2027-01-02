@@ -8,3 +8,4 @@ doc/
 
 # OS noise
 .DS_Store
+/flatbuffers-doc/doc/

@@ -351,7 +351,7 @@ two padding primitives are exposed for completeness:
 
 @section[#:tag "interop"]{Interoperability with flatc}
 
-The test suite (@filepath{flatbuffers/test/flatbuffers-test.rkt}) checks:
+The test suite (@filepath{flatbuffers-test/flatbuffers-test.rkt}) checks:
 
 @itemlist[
  @item{binaries produced by @tt{flatc -b} from JSON test data (including a
